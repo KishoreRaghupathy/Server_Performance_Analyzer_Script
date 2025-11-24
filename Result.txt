@@ -1,0 +1,75 @@
+=====================================
+     SERVER STATS MENU (AUTOMATION)
+=====================================
+1. Total CPU Usage
+2. Total Memory Usage
+3. Total Disk Usage
+4. Top 5 CPU-consuming processes
+5. Top 5 Memory-consuming processes
+6. Run ALL stats (Full Report)
+7. Exit
+8. Run ALL stats (Compact Output Only)
+-------------------------------------
+Choose an option (1-8): 6
+
+=====================================
+       FULL SERVER PERFORMANCE REPORT
+=====================================
+➡️  TOTAL CPU USAGE
+CPU Usage: 1%
+
+➡️  MEMORY USAGE
+Used: 526 MB / Total: 7638 MB (6.89%)
+
+➡️  DISK USAGE (ROOT PARTITION)
+Used: 1.3G / Total: 1007G (1% Used)
+
+➡️  TOP 5 PROCESSES BY CPU USAGE
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     90 systemd-udevd    0.0
+     43 systemd-journal  0.0
+    106 systemd-resolve  0.0
+    215 unattended-upgr  0.0
+
+➡️  TOP 5 PROCESSES BY MEMORY USAGE
+    PID COMMAND         %MEM
+    215 unattended-upgr  0.2
+     43 systemd-journal  0.1
+    106 systemd-resolve  0.1
+      1 systemd          0.1
+    188 wsl-pro-service  0.1
+
+Press Enter to return to menu...
+
+=====================================
+     SERVER STATS MENU (AUTOMATION)
+=====================================
+1. Total CPU Usage
+2. Total Memory Usage
+3. Total Disk Usage
+4. Top 5 CPU-consuming processes
+5. Top 5 Memory-consuming processes
+6. Run ALL stats
+7. Exit
+-------------------------------------
+Choose an option (1-7): all
+
+❌ Invalid option. Please try again.
+Press Enter to return to menu...
+
+=====================================
+     SERVER STATS MENU (AUTOMATION)
+=====================================
+1. Total CPU Usage
+2. Total Memory Usage
+3. Total Disk Usage
+4. Top 5 CPU-consuming processes
+5. Top 5 Memory-consuming processes
+6. Run ALL stats
+7. Exit
+-------------------------------------
+Choose an option (1-7): 1-7
+
+❌ Invalid option. Please try again.
+Press Enter to return to menu...
